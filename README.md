@@ -16,10 +16,6 @@ Build Software for cokerr.
 ![Web](https://img.shields.io/badge/-Web-000000?style=flat-square&logo=google-chrome&logoColor=white)
 
 
-
-[![Most Used Languages](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=cokerr9&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact&cache_seconds=1800)](https://github.com/cokerr9)
-
----
 [![Profile Views](https://komarev.com/ghpvc/?username=cokerr9&color=blue)](https://github.com/cokerr9)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
